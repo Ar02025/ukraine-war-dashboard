@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+header {
+    background: #003366;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+.stats {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    justify-content: center;
+}
+.stat-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+#map {
+    height: 400px;
+    margin: 1rem;
+    border-radius: 8px;
+    overflow: hidden;
+}
+footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.8rem;
+    background: #222;
+    color: white;
+}

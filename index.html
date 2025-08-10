@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ukraine War Dashboard</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Ukraine War Dashboard</h1>
+        <p>Real-time data from open sources</p>
+    </header>
+
+    <main>
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="casualties">Loading...</h2>
+                <p>Reported Civilian Casualties</p>
+            </div>
+            <div class="stat-card">
+                <h2 id="equipment">Loading...</h2>
+                <p>Documented Equipment Losses</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Casualties Over Time</h2>
+            <canvas id="casualtyChart"></canvas>
+        </section>
+
+        <section>
+            <h2>Conflict Map</h2>
+            <div id="map"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Data from OHCHR, Oryx, and ACLED (public APIs)</p>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
